@@ -21,7 +21,10 @@ This repo gives you that habit in four forms:
 - a **skill**, `go-out-then-in`, that takes private skills public as a generic plugin, then grafts your own details back on as a profile overlay (optional private procedure: `go-out-then-in.md` in the same data folder as `reindex.md`);
 - a **skill**, `skill-or-not`, that runs the full checklist on demand ("I think this
   is replicable, run the checklist");
+- the **skill-capture skills**, absorbed from Skill-This: `skill-this` (turn the workflow just completed into a skill), `improve-skill` (update an existing one), `setup` (save your gateway, clones and marketplace map) and `complementary-plugins`;
 - an **installer** that propagates the snippet into every agent you have.
+
+Absorbed skill-this on 2026-11-29 (its old README and manifest are in `earlier/Skill-This/`). Its data folder is unchanged: `skill-this`, `improve-skill` and `setup` still read and write `skill-this/` (`$SKILL_THIS_DATA`, `$CLAUDE_USER_DATA/skill-this/`, `~/.claude-user-data/skill-this/`), while `reindex` and `go-out-then-in` use `skill-genie/`.
 
 ## The heuristic
 

@@ -124,7 +124,7 @@ background subagent, when the environment has them:
    the pitfalls and wrong turns, where the skill goes (plugin, visibility), and the
    draft's path for C. Strip anything personal if the destination is public.
 2. **Point it at the writing skill.** If a skill-capture skill is available (for
-   example `skill-this:skill-this` to write, `skill-this:improve-skill` to update),
+   example `skill-genie:skill-this` to write, `skill-genie:improve-skill` to update),
    tell the subagent to follow it. Otherwise give it the target plugin's
    conventions.
 3. **Have it finish the job.** It saves, commits and pushes as the user's shipping
